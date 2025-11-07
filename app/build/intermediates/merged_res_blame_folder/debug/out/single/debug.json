@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.kamil_zadanie.app-merged_res-31:/drawable_kot1.jpg.flat",
+        "source": "com.example.kamil_zadanie.app-main-33:/drawable/kot1.jpg"
+    },
+    {
+        "merged": "com.example.kamil_zadanie.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.example.kamil_zadanie.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.kamil_zadanie.app-merged_res-31:/drawable_kot3.jpg.flat",
+        "source": "com.example.kamil_zadanie.app-main-33:/drawable/kot3.jpg"
+    },
+    {
+        "merged": "com.example.kamil_zadanie.app-merged_res-31:/drawable_kot4.jpg.flat",
+        "source": "com.example.kamil_zadanie.app-main-33:/drawable/kot4.jpg"
+    },
+    {
+        "merged": "com.example.kamil_zadanie.app-merged_res-31:/drawable_kot2.jpg.flat",
+        "source": "com.example.kamil_zadanie.app-main-33:/drawable/kot2.jpg"
+    }
+]

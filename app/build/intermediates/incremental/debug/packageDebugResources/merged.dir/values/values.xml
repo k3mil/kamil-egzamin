@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="blue_bg">#1565C0</color>
+    <color name="teal_dark">#004C40</color>
+    <color name="teal_main">#00796B</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">kamil-zadanie</string>
+    <string name="author">Autor: 00000000000</string>
+    <string name="btn_next">NEXT</string>
+    <string name="btn_prev">PREV</string>
+    <string name="switch_blue">Tło niebieskie?</string>
+    <string name="title_galeria">Galeria</string>
+    <string name="which_image">Który obraz wyświetlić?</string>
+    <style name="Theme.KamilZadanie" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/teal_dark</item>
+    </style>
+</resources>

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">kamil-zadanie</string>
+    <string name="title_galeria">Galeria</string>
+    <string name="btn_prev">PREV</string>
+    <string name="btn_next">NEXT</string>
+    <string name="which_image">Który obraz wyświetlić?</string>
+    <string name="switch_blue">Tło niebieskie?</string>
+    <string name="author">Autor: 00000000000</string>
+</resources>

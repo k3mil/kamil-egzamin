@@ -1,0 +1,28 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color blue_bg
+color teal_dark
+color teal_main
+color white
+drawable kot1
+drawable kot2
+drawable kot3
+drawable kot4
+id btnNext
+id btnPrev
+id etNumber
+id imageViewCat
+id rootLayout
+id switchBlue
+id tvAuthor
+id tvTitle
+layout activity_main
+string app_name
+string author
+string btn_next
+string btn_prev
+string switch_blue
+string title_galeria
+string which_image
+style Theme.KamilZadanie
